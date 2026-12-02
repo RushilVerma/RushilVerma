@@ -1,4 +1,4 @@
-# Rushil Verma
+# [Rushil Verma](https://redemption-game.pages.dev/)
 
 **GPU software engineer working on AI inference and OpenCL kernel development**
 
@@ -22,9 +22,11 @@ This profile showcases my independent projects and publicly shareable/non-propri
 
 | Project | What it demonstrates |
 |---|---|
-| [Gesture-Speech](https://github.com/RushilVerma/Gesture-Speech) | Indian Sign Language recognition and speech translation using computer vision and ML. |
-| [RemoteScreenX](https://github.com/RushilVerma/RemoteScreenX) | Real-time screen streaming and remote control using Node.js, React Native and WebSockets. |
-| [WiFi-Monster-Truck](https://github.com/RushilVerma/Wifi-Monster-Truck) | Embedded C++ and firmware development. |
+| [Gesture-Speech](https://github.com/RushilVerma/Gesture-Speech) | Two-way Indian Sign Language translation: a TensorFlow/Keras CNN with OpenCV preprocessing recognizes alphabet signs from a webcam and speaks them, while spoken input is shown as ISL alphabet images. |
+| [RemoteScreenX](https://github.com/RushilVerma/RemoteScreenX) | Remote screen viewing and mouse control: a Node.js PC server streams screen frames and cursor position over WebSockets to a React Native app, which sends back movement and click commands executed with RobotJS. |
+| [Bugs & Brews](https://github.com/RushilVerma/redemption-game) | Browser portfolio and third-person 3D office game foundation built with TypeScript, PlayCanvas and Vite, using WebGPU with a WebGL 2 fallback. [Play online](https://redemption-game.pages.dev/) |
+| [WiFi-Monster-Truck](https://github.com/RushilVerma/Wifi-Monster-Truck) | Wi-Fi-controlled rechargeable RC truck: an Android app commands a NodeMCU (ESP8266), which relays over serial to an Arduino UNO driving four DC motors through L298 motor drivers. |
+| [GPSBeacon](https://github.com/RushilVerma/GPSBeacon) | Android app in Kotlin and Jetpack Compose that saves GPS locations, calculates distance, bearing and altitude difference between two points, and exports/imports location history. |
 
 ---
 
