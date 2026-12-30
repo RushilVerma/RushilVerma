@@ -1,4 +1,4 @@
-# [Rushil Verma](https://redemption-game.pages.dev/)
+# [Rushil Verma](https://rushilverma.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/RushilVerma)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/rushil-verma)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:rushilverma07@gmail.com)
